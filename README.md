@@ -1,4 +1,4 @@
-# verbaterm-com
+# Verbaterm
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-verbaterm-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://verbaterm.com/
+Verbaterm provides plain‑English reviews of Terms of Service, privacy policies, and subscription agreements. By uploading or pasting policy text, users receive a concise risk summary with severity scores, citations to source excerpts, and themed sections such as data use, cancellation, and renewal clauses. The service operates in beta, offering free limited reviews and paid plans for higher volume, while ensuring that private submissions remain confidential and never published publicly.
+
+**Areas:** Company · PolicyReview · LegalTech · SaaS · AI
+
+## Verbaterm on APIs.io
+
+Everything profiled for Verbaterm is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/verbaterm-com/](https://apis.io/providers/verbaterm-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Verbaterm Account API](https://apis.io/apis/verbaterm-com/verbaterm-com-account-api/) — API entitlement and current-month credit usage.
+- [Verbaterm AI actions API](https://apis.io/apis/verbaterm-com/verbaterm-com-ai-actions-api/) — Private review and Ask/Q&A — require API key; debit plan allowance.
+- [Verbaterm Discovery API](https://apis.io/apis/verbaterm-com/verbaterm-com-discovery-api/) — Machine-readable discovery and agent onboarding.
+- [Verbaterm Public library API](https://apis.io/apis/verbaterm-com/verbaterm-com-public-library-api/) — Keyless (~150/day/IP, 1–2 QPS) or API-credit authenticated corpus reads.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Verbaterm Agentic Access](https://apis.io/agentic-access/verbaterm-com/verbaterm-com-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [ApiAccount](https://apis.io/schemas/verbaterm-com/verbaterm-com-api-account/)
+- [AskRequest](https://apis.io/schemas/verbaterm-com/verbaterm-com-ask-request/)
+- [LibraryListItem](https://apis.io/schemas/verbaterm-com/verbaterm-com-library-list-item/)
+- [StartReviewRequest](https://apis.io/schemas/verbaterm-com/verbaterm-com-start-review-request/)
+- [StartReviewResponse](https://apis.io/schemas/verbaterm-com/verbaterm-com-start-review-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Verbaterm Com Context](https://apis.io/jsonld/verbaterm-com/verbaterm-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Verbaterm API Rules](https://apis.io/rules/verbaterm-com/verbaterm-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Verbaterm Authentication](https://apis.io/security/verbaterm-com/verbaterm-com-authentication/)
+- [Verbaterm Domain Security](https://apis.io/security/verbaterm-com/verbaterm-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Verbaterm Plans Pricing](https://apis.io/plans/verbaterm-com/verbaterm-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://verbaterm.com/)
+- [Documentation](https://verbaterm.com/developers)
+- [Getting started](https://verbaterm.com/how-it-works)
+- [API reference](https://verbaterm.com/developers?credits=5000)
+- [Pricing](https://verbaterm.com/plans)
+- [Blog](https://verbaterm.com/blog)
+- [Terms of service](https://verbaterm.com/terms)
+- [Privacy policy](https://verbaterm.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 58.0** — strong · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 57.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 58.8 |
+| Access clarity | 73.2 |
+
+**Agent readiness 29.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/verbaterm-com/](https://apis.io/providers/verbaterm-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Verbaterm: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/verbaterm-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
